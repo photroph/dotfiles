@@ -17,7 +17,9 @@ links=(
   "herdr.config.toml:$HOME/.config/herdr/config.toml"
   ".claude/keybindings.json:$HOME/.claude/keybindings.json"
   ".claude/settings.json:$HOME/.claude/settings.json"
+  ".claude/CLAUDE.md:$HOME/.claude/CLAUDE.md"
   ".claude/hooks/session-title-from-ai.sh:$HOME/.claude/hooks/session-title-from-ai.sh"
+  "codex/AGENTS.md:$HOME/.codex/AGENTS.md"
   "codex/rules/git-remote-write.rules:$HOME/.codex/rules/git-remote-write.rules"
   "init.lua:$HOME/.config/nvim/init.lua"
 )
