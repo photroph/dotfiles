@@ -10,6 +10,19 @@
           }
         ]
       }
+    ],
+    "PermissionRequest": [
+      {
+        "matcher": ".*aws___run_script$",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "/usr/bin/python3 \"$HOME/.codex/hooks/aws_mcp_guard.py\"",
+            "timeout": 5,
+            "statusMessage": "Checking whether the AWS script is read-only"
+          }
+        ]
+      }
     ]
   }
 }
