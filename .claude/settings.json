@@ -11,6 +11,7 @@
   "attribution": {
     "sessionUrl": false
   },
+  "awaySummaryEnabled": false,
   "statusLine": {
     "type": "command",
     "command": "~/.claude/statusline.sh",
