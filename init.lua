@@ -49,7 +49,7 @@ vim.api.nvim_set_keymap('v', '<D-c>', '"+y', { noremap = true, silent = true})
 vim.api.nvim_set_keymap('n', '<Esc><Esc>', ':nohlsearch<CR>', { noremap = true, silent = true})
 -- jj to esc
 vim.api.nvim_set_keymap('i', 'jj', '<Esc>', { noremap = true, silent = true})
-vim.api.nvim_set_keymap('n', 'x', '_x', { noremap = true, silent = true})
+vim.api.nvim_set_keymap('n', 'x', '"_x', { noremap = true, silent = true})
 -- prohibit arrow keys
 vim.api.nvim_set_keymap('n', '<Up>', '<Nop>', { noremap = true, silent = true})
 vim.api.nvim_set_keymap('n', '<Down>', '<Nop>', { noremap = true, silent = true})
