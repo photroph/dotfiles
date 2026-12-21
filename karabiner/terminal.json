@@ -1,0 +1,27 @@
+{
+  "title": "settings for terminal apps",
+  "rules": [
+    {
+      "description": "Ghostty で Ctrl+G を押したときに英数キーも送信する",
+      "manipulators": [
+        {
+          "type": "basic",
+          "from": {
+            "key_code": "g",
+            "modifiers": { "mandatory": ["control"] }
+          },
+          "to": [
+            { "key_code": "g", "modifiers": ["control"] },
+            { "key_code": "japanese_eisuu" }
+          ],
+          "conditions": [
+            {
+              "type": "frontmost_application_if",
+              "bundle_identifiers": ["^com\\.mitchellh\\.ghostty$"]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
