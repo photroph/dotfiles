@@ -45,9 +45,9 @@ height = "80%"
 key = "ctrl+g"
 type = "popup"
 command = "lazygit"
-description = "open Lazygit popup pain"
-width = "80%"
-height = "80%"
+description = "open Lazygit popup pane"
+width = "100%"
+height = "95%"
 
 [[keys.command]]
 key = "prefix+shift+b"
