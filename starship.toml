@@ -73,7 +73,7 @@ $meson\
 $spack\
 $memory_usage\
 $aws\
-$gcloud\
+${custom.gcloud}\
 $openstack\
 $azure\
 $nats\
@@ -110,6 +110,20 @@ home_symbol = '  ' # nf-costum-home
 read_only = "󰌾"
 style = 'bold bg:#7aa2f7 fg:#1a1b26'
 truncation_symbol = '  ' # nf-fa-folder_open
+
+# ログイン中のときだけ project を表示する
+# 標準の gcloud モジュールは account の有無で project を出し分けられないので custom で代用
+# gcloud は起動が遅いので、設定ファイルを直接読む
+[custom.gcloud]
+when = true
+shell = ['sh']
+command = '''
+d=${CLOUDSDK_CONFIG:-$HOME/.config/gcloud}
+c=${CLOUDSDK_ACTIVE_CONFIG_NAME:-$(cat "$d/active_config" 2>/dev/null)}
+awk -F' *= *' '/^\[/{s=$0} s=="[core]"{v[$1]=$2} END{if(v["account"]!="")print v["project"]}' "$d/configurations/config_$c" 2>/dev/null
+'''
+format = '(on [󱇶 $output]($style) )'  # nf-md-google_cloud
+style = 'bold blue'
 
 [git_branch]
 style = 'fg:#000000 bg:#1ba28b'
