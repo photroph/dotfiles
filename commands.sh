@@ -5,6 +5,7 @@ brew list --installed-on-request
 
 docker builder prune # Remove unused build cache
 
+gcloud auth revoke # Log out of gcloud (revoke the active account's credentials)
 
 git reset --soft HEAD^ # Undo last commit but keep changes staged
 
